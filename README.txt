@@ -4333,3 +4333,12 @@ LEGALSERVER FABRIC AND GOVERNANCE
 
 CAPABILITY STATUS
 - Existing LegalServer Fabric, staff-calendar, and privacy-governance capabilities were improved and verified; no credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-11-21 (Session — LegalServer Fabric v1.15 verification and v1.16 draft)
+====================================================
+
+LEGALSERVER FABRIC AND GOVERNANCE
+- Implemented, built, locally tested, reloaded, and smoke-tested the approved Fabric v1.15 work; the full post-reload smoke test passed all 32 tools, with freshness output including CALENDAR_INFO.
+- Prepared the requested v1.16 AGENTS.md documentation change as a separate, unapproved draft and unified diff; the live AGENTS.md and Fabric code were left unchanged.
+- Preserved privacy controls and excluded credentials, tokens, client data, and message contents from this README.
