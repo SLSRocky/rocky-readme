@@ -4342,3 +4342,17 @@ LEGALSERVER FABRIC AND GOVERNANCE
 - Implemented, built, locally tested, reloaded, and smoke-tested the approved Fabric v1.15 work; the full post-reload smoke test passed all 32 tools, with freshness output including CALENDAR_INFO.
 - Prepared the requested v1.16 AGENTS.md documentation change as a separate, unapproved draft and unified diff; the live AGENTS.md and Fabric code were left unchanged.
 - Preserved privacy controls and excluded credentials, tokens, client data, and message contents from this README.
+
+====================================================
+2026-11-23 (Session — LegalServer Fabric v1.18 and reporting recovery)
+====================================================
+
+LEGALSERVER FABRIC AND GOVERNANCE
+- Implemented the approved Fabric v1.18 capability set: inactive-case and case-note activity tools, bringing the governed connector to 35 tools.
+- Applied the approved case-note fallback fix, rebuilt and typechecked the source, reloaded the managed connector, and passed the full 35/35 smoke test with 19 freshness rows including CASE_NOTES.
+- Added the approved Case notes and activity guidance to AGENTS.md while preserving read-only, minimum-necessary, and durable-memory privacy controls.
+
+REPORTING OPERATIONS
+- Recovered and completed the RTC weekly report rerun for Nov. 16–22: 46,837 records fetched, four PDFs generated and uploaded, an unsent Microsoft 365 draft created, and temporary files cleaned up.
+- The YULAA weekly extraction again stopped at the LegalServer report fetch with HTTP 401; no downstream writes were made.
+- No credentials, tokens, client data, or message contents were added to this README.
