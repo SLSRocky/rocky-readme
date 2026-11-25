@@ -4356,3 +4356,18 @@ REPORTING OPERATIONS
 - Recovered and completed the RTC weekly report rerun for Nov. 16–22: 46,837 records fetched, four PDFs generated and uploaded, an unsent Microsoft 365 draft created, and temporary files cleaned up.
 - The YULAA weekly extraction again stopped at the LegalServer report fetch with HTTP 401; no downstream writes were made.
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-11-24 (Session — LegalServer Fabric v1.19–v1.21 and Teams setup)
+====================================================
+
+LEGALSERVER FABRIC AND GOVERNANCE
+- Implemented, reloaded, and fully smoke-tested the approved Fabric v1.19, v1.20, and v1.21 changes; the governed connector reached 42 tools with freshness coverage including adverse-party and case-alert data.
+- Added the approved adverse-party, freshness-label, and case-alert guidance to AGENTS.md while preserving read-only, minimum-necessary, and durable-memory privacy controls.
+- Completed governed alert lookups and verified the available alert categories and metadata; Fabric does not expose alert text.
+
+MICROSOFT TEAMS
+- Configured and verified the Teams channel setup, installed the channel plugin, refreshed the Gateway, and prepared the organization app package for Matt’s restricted personal installation; response testing remains dependent on the final Teams-side setup.
+- Confirmed the Gateway remained healthy after the Node.js security upgrade.
+
+- No credentials, tokens, client data, or message contents were added to this README.
