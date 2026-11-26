@@ -4371,3 +4371,18 @@ MICROSOFT TEAMS
 - Confirmed the Gateway remained healthy after the Node.js security upgrade.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-11-25 (Session — OpenClaw maintenance and Teams delivery troubleshooting)
+====================================================
+
+OPENCLAW MAINTENANCE
+- Reviewed the safe update path after Matt asked about preserving configuration; the Gateway remained healthy, no destructive update was run, and recovery backups/configuration protections were retained.
+- Upgraded Node.js to 24.22.3, resolving the prior security-level warning.
+
+MICROSOFT TEAMS
+- Corrected and verified separate Teams app packages with the configured Bot ID and incremented versions, preserving the originals.
+- Diagnosed and corrected the OpenClaw Teams App ID/client-credential alignment, securely refreshed the protected credential, restarted the Gateway, and verified the Teams plugin/channel as connected and working.
+- Verified the public tunnel and authenticated /api/messages route; pairing was approved and inbound Teams activities reached Rocky. Outbound replies remained blocked by a Teams service/conversation URL issue, with Azure Bot/Direct Line delivery still requiring follow-up.
+
+- No credentials, tokens, client data, or message contents were added to this README.
