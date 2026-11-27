@@ -4386,3 +4386,17 @@ MICROSOFT TEAMS
 - Verified the public tunnel and authenticated /api/messages route; pairing was approved and inbound Teams activities reached Rocky. Outbound replies remained blocked by a Teams service/conversation URL issue, with Azure Bot/Direct Line delivery still requiring follow-up.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-11-26 (Session — Teams integration verification and Gateway diagnostics)
+====================================================
+
+MICROSOFT TEAMS
+- Verified the Teams channel/plugin is installed, enabled, connected, and working; preserved the existing pairing and group allowlist policies.
+- Created and verified the current organization app package and confirmed the Cloudflare tunnel routes the public messaging endpoint to the local Gateway.
+- Confirmed inbound Teams messages reach Rocky, but outbound replies remain blocked by the Teams/OpenClaw consumer lifecycle and conversation service-URL failure; no automatic replay was used to avoid duplicate delivery.
+
+GATEWAY DIAGNOSTICS
+- Confirmed the Gateway listener remained healthy; attributed elevated CPU and latency to transient schema-inspection workers, large Git diff reads, and slow session-context database snapshots.
+- No configuration writes, service restarts, process termination, or data deletion were performed during the diagnosis.
+- No credentials, tokens, client data, or message contents were added to this README.
