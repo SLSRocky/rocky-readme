@@ -4400,3 +4400,17 @@ GATEWAY DIAGNOSTICS
 - Confirmed the Gateway listener remained healthy; attributed elevated CPU and latency to transient schema-inspection workers, large Git diff reads, and slow session-context database snapshots.
 - No configuration writes, service restarts, process termination, or data deletion were performed during the diagnosis.
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-11-27 (Session — Teams delivery diagnosis and media finishing)
+====================================================
+
+MICROSOFT TEAMS
+- Verified the Azure Bot, tenant, endpoint, tunnel, Gateway, and Teams channel boundaries; public requests reached OpenClaw and invalid authentication was rejected as expected.
+- Identified the remaining delivery issue as the Teams DM pairing policy rather than the tunnel or Gateway; Matt approved the pairing request, the sender was allowlisted, and normal inbound Teams replies were verified.
+- Documented a safe, temporary boundary-by-boundary logging and single-message correlation procedure for any remaining Teams delivery investigation.
+
+MEDIA WORKFLOW
+- Corrected and verified the birthday montage ending by extending the final source segment while retaining prior corrections and the outro; the resulting MP4 decoded successfully.
+
+- No credentials, tokens, client data, or message contents were added to this README.
