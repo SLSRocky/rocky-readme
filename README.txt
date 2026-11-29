@@ -4414,3 +4414,16 @@ MEDIA WORKFLOW
 - Corrected and verified the birthday montage ending by extending the final source segment while retaining prior corrections and the outro; the resulting MP4 decoded successfully.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-11-28 (Session — Teams repair/rollback and media finishing)
+====================================================
+
+MICROSOFT TEAMS AND OPENCLAW
+- Investigated the Teams outbound-delivery failure and added a narrowly scoped service-URL fallback plus automatic visible-reply handling; the configuration and plugin changes were validated during the repair.
+- After the mention-gating change caused an ingress regression, compared the known-good state, rolled back the Teams-specific overrides and fallback code, restarted the Gateway, and verified the restored runtime state and registered messaging endpoint.
+- Preserved credentials, tokens, client data, and message contents outside this README.
+
+MEDIA WORKFLOW
+- Rebuilt and verified the birthday montage from the corrected local media set, excluding deleted HEIC files and an exact duplicate video, retaining the animated closing slide, and rebuilding the audio/video paths independently.
+- Corrected a source-video audio bleed by isolating the affected clip and matching its audio duration to the video; the final MP4 passed a full decode verification.
