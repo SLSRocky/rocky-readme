@@ -4427,3 +4427,12 @@ MICROSOFT TEAMS AND OPENCLAW
 MEDIA WORKFLOW
 - Rebuilt and verified the birthday montage from the corrected local media set, excluding deleted HEIC files and an exact duplicate video, retaining the animated closing slide, and rebuilding the audio/video paths independently.
 - Corrected a source-video audio bleed by isolating the affected clip and matching its audio duration to the video; the final MP4 passed a full decode verification.
+
+====================================================
+2026-11-29 (Session — Teams app package refresh)
+====================================================
+
+MICROSOFT TEAMS
+- Re-versioned the Rocky Teams organization app package to 2.3 with the supplied custom color icon, retained the required outline icon, and preserved personal scope and file support.
+- Verified the manifest schema, package contents, icon dimensions, and ZIP integrity; the Azure messaging endpoint remains configured outside the manifest and unchanged.
+- No credentials, tokens, client data, or message contents were added to this README.
