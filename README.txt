@@ -4436,3 +4436,17 @@ MICROSOFT TEAMS
 - Re-versioned the Rocky Teams organization app package to 2.3 with the supplied custom color icon, retained the required outline icon, and preserved personal scope and file support.
 - Verified the manifest schema, package contents, icon dimensions, and ZIP integrity; the Azure messaging endpoint remains configured outside the manifest and unchanged.
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-11-30 (Session — Teams streaming fix and LegalServer access cleanup)
+====================================================
+
+MICROSOFT TEAMS AND OPENCLAW
+- Patched the Teams-only streaming reply path to reuse one activity, preserve Markdown formatting, and prevent duplicate fallback messages; syntax validation, Gateway restart, and live Teams verification passed with one complete correctly formatted reply bubble.
+- Discord behavior was intentionally unchanged.
+
+LEGALSERVER ACCESS GOVERNANCE
+- Removed retired LegalServer API/MCP references and artifacts from Grace and Dexter, verified Lucy has no MCP servers or LegalServer references, and preserved Rocky’s governed legalserver-fabric connection.
+- Installed and verified the approved Lucy maintenance SSH key for future read-only maintenance.
+
+- No credentials, tokens, client data, or message contents were added to this README.
