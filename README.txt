@@ -4450,3 +4450,20 @@ LEGALSERVER ACCESS GOVERNANCE
 - Installed and verified the approved Lucy maintenance SSH key for future read-only maintenance.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-01 (Session — Adrian LIVE migration and shared LegalServer Fabric work)
+====================================================
+
+ADRIAN ISOLATED RUNTIME
+- Completed the approved selective workspace and environment migration into Adrian’s LIVE isolated service, retained rollback material, restarted the service successfully, and verified Teams delivery; credentials and runtime-sensitive state were excluded from the migration notes.
+- Reverted Adrian’s /checkpoint behavior to the memory-handoff-only workflow requested by Matt; Rocky’s separate checkpoint behavior was left unchanged.
+
+LEGALSERVER FABRIC
+- Built Rocky’s current governed Fabric release and completed its bounded 42-tool smoke test; added versioned shared-deployment materials for Rocky and Adrian without copying credentials or changing unrelated runtimes.
+- Verified Adrian’s live runtime exposes the governed 42-tool Fabric surface and freshness check; protected service-side configuration remained unchanged where the runtime permissions/control path was unavailable.
+
+REPORTING
+- Completed and verified the November SLS and RTC funnel reports, including local artifacts, SharePoint uploads, and an unsent Outlook draft.
+
+- No credentials, tokens, client data, or message contents were added to this README.
