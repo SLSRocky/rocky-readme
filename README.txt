@@ -4467,3 +4467,18 @@ REPORTING
 - Completed and verified the November SLS and RTC funnel reports, including local artifacts, SharePoint uploads, and an unsent Outlook draft.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-02 (Session — Adrian LIVE migration and Teams allowlist diagnosis)
+====================================================
+
+ADRIAN ISOLATED RUNTIME
+- Staged the approved SharePoint MCP migration into Adrian’s LIVE isolated runtime, including the wrapper, registration, and protected service-owned credential path; no secret values were read or logged.
+- Migrated the Monday daily call-summary scripts to Adrian-owned paths and environment files, retained rollback copies, and passed Python syntax validation.
+- Installed protected credential files for GitHub, Vercel, and AssetPanda without exposing them as MCPs; the legacy workspace was not bulk-copied because of sensitive data and Rocky-specific paths.
+
+MICROSOFT TEAMS
+- Diagnosed Adrian’s Teams delivery allowlist issue: inbound delivery and the webhook were working, while the active service configuration—not the inactive home configuration—still had pairing policy with no matching sender.
+- Prepared the explicit active-config change and verification steps; no model-provider change was made. SharePoint handshake proof and final allowlist verification remain follow-up items.
+
+- No credentials, tokens, client data, or message contents were added to this README.
