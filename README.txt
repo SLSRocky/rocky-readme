@@ -4482,3 +4482,17 @@ MICROSOFT TEAMS
 - Prepared the explicit active-config change and verification steps; no model-provider change was made. SharePoint handshake proof and final allowlist verification remain follow-up items.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-03 (Session — Teams diagnostics and LegalServer Fabric v1.23)
+====================================================
+
+MICROSOFT TEAMS AND OPENCLAW
+- Investigated Teams responsiveness and the Ally SQLite worker queue; a Gateway restart cleared the observed queue-capacity errors, and Teams plus Adrian were verified running afterward.
+- Recorded the remaining Discord configured-channel access warnings and prior non-remediated Gateway/plugin warnings; no unrelated remediation was applied.
+
+LEGALSERVER FABRIC AND GOVERNANCE
+- Deployed the approved LegalServer Fabric v1.23 as shared release v0.16.0, saved the approved AGENTS.md copy with rollback material, and verified the full 42-tool smoke test.
+- Updated the main Gateway policy with the verified WebChat requester identity for approved maintenance and confirmed the Fabric/Benefits reporting behavior.
+
+- No credentials, tokens, client data, or message contents were added to this README.
