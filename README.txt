@@ -4496,3 +4496,14 @@ LEGALSERVER FABRIC AND GOVERNANCE
 - Updated the main Gateway policy with the verified WebChat requester identity for approved maintenance and confirmed the Fabric/Benefits reporting behavior.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-04 (Session — LS2LF/LFNET compatibility and security review)
+====================================================
+
+LS2LF / LFNET PILOT
+- Completed a host and application inventory for the existing LS2LF importer, confirming its Windows/.NET Framework runtime, scheduled-task operation, and current LFNET version.
+- Identified excessive local-user FullControl permissions on the importer and import directories as an application-integrity risk; recommended restricting access before further rollout.
+- Designed a side-by-side LFNET 1.6 pilot that leaves the existing LFNET 1.3 installation and importer unchanged, with a separate worker process, service account, restricted permissions, read-only validation first, and no mixed-version process loading.
+
+- No credentials, tokens, client data, or message contents were added to this README.
