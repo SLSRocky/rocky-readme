@@ -3129,6 +3129,7 @@ CAPABILITY STATUS
 - Critter now has verified Discord routing plus local semantic search and conversation-context management.
 - No credentials, tokens, client data, or message contents were added to this README.
 
+
 ====================================================
 2026-09-05 (Session 103 — Critter memory, responsiveness, Dropbox, and storage operations)
 ====================================================
@@ -4505,5 +4506,16 @@ LS2LF / LFNET PILOT
 - Completed a host and application inventory for the existing LS2LF importer, confirming its Windows/.NET Framework runtime, scheduled-task operation, and current LFNET version.
 - Identified excessive local-user FullControl permissions on the importer and import directories as an application-integrity risk; recommended restricting access before further rollout.
 - Designed a side-by-side LFNET 1.6 pilot that leaves the existing LFNET 1.3 installation and importer unchanged, with a separate worker process, service account, restricted permissions, read-only validation first, and no mixed-version process loading.
+
+- No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-05 (Session — LS2LF read-only probe preparation)
+====================================================
+
+LS2LF / LFNET PILOT
+- Created an isolated, C010-restricted, read-only LS2LF probe scaffold with `-LS` case mapping, Windows build/package scripts, and safety documentation; the production installation remains out of scope.
+- Retrieved and validated the approved LFNET 1.6.0.0 assembly, documentation, and relevant examples into the isolated repository; vendor reference binaries were retained as non-executable reference material.
+- Confirmed the project API calls against vendor examples and prepared a source package; final .NET Framework compilation and test ZIP remain pending on Windows because this host lacks MSBuild.
 
 - No credentials, tokens, client data, or message contents were added to this README.
