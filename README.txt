@@ -4519,3 +4519,15 @@ LS2LF / LFNET PILOT
 - Confirmed the project API calls against vendor examples and prepared a source package; final .NET Framework compilation and test ZIP remain pending on Windows because this host lacks MSBuild.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-06 (Session — LS2LF/LFNET proof-of-concept and document retrieval)
+====================================================
+
+LS2LF / LFNET PILOT
+- Built and packaged the isolated LFNET 1.6 read-only probe, verified its expected package contents, and completed the controlled C010 test without modifying the production LS2LF installation.
+- Completed the controlled LFNET write-path proof of concept using the isolated copy-test workflow; the destination document was verified and the test scope remained separated from production.
+- Added the LegalServer document-retrieval worker using API v2 search/detail endpoints and documented download URLs, with relative-URL handling and an explicit alternate-host allowlist.
+- Staged 7 of 10 retrieved documents safely; three duplicate `files.zip` names were refused rather than overwritten. Collision-safe suffixing remains the next implementation step before rerunning into an existing staging directory.
+
+- No credentials, tokens, client data, or message contents were added to this README.
