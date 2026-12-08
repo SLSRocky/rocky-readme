@@ -4531,3 +4531,20 @@ LS2LF / LFNET PILOT
 - Staged 7 of 10 retrieved documents safely; three duplicate `files.zip` names were refused rather than overwritten. Collision-safe suffixing remains the next implementation step before rerunning into an existing staging directory.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-07 (Session — routing, reporting, and webhook diagnostics)
+====================================================
+
+OPENCLAW AND MICROSOFT TEAMS
+- Corrected and hot-reloaded Teams routing so Matt/Rocky traffic reaches main while Adrian traffic reaches Ally; verified the change without a Gateway restart.
+- Confirmed the Dexter Azure application identity and documented the supported protected-credential authentication path; no secret value was exposed.
+
+REPORTING AND LEGALSERVER
+- Stored the LegalServer bearer credential in the protected Secret Store and successfully tested it against the RTC saved report.
+- Completed and verified the RTC weekly package for Nov 30–Dec 6 and monthly package for Nov 1–30, including four uploaded PDFs and an unsent Outlook draft for each package.
+
+PDC REOPEN HOOK
+- Verified the deployed webhook endpoint and shared secret path; a controlled reopen reached the app and LegalServer Matter API, but Notes API requests returned HTTP 401. The remaining action is to grant or replace the production credential with Notes API permissions before retesting.
+
+- No credentials, tokens, client data, or message contents were added to this README.
