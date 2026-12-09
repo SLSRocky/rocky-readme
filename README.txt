@@ -4548,3 +4548,14 @@ PDC REOPEN HOOK
 - Verified the deployed webhook endpoint and shared secret path; a controlled reopen reached the app and LegalServer Matter API, but Notes API requests returned HTTP 401. The remaining action is to grant or replace the production credential with Notes API permissions before retesting.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-08 (Session — Dexter Teams and LegalServer Fabric activation)
+====================================================
+
+DEXTER ISOLATED RUNTIME
+- Corrected Dexter’s active service configuration by removing the stale retired LegalServer connector and registering the Dexter-owned governed LegalServer Fabric MCP; hot reload succeeded and the service remained active.
+- Verified Dexter’s protected Microsoft/Key Vault authentication path, Fabric initialization, discovery of the governed tool surface, Teams delivery, and Matt’s confirmation that the runtime is working well.
+- Aligned Dexter’s Teams delivery settings with Rocky and Adrian for consistent typing, visible replies, reactions, and typing indicators; existing allowlists and credentials were preserved.
+
+- No credentials, tokens, client data, or message contents were added to this README.
