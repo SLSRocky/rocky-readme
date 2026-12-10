@@ -4559,3 +4559,21 @@ DEXTER ISOLATED RUNTIME
 - Aligned Dexter’s Teams delivery settings with Rocky and Adrian for consistent typing, visible replies, reactions, and typing indicators; existing allowlists and credentials were preserved.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-09 (Session — Grace Teams and LegalServer Fabric activation)
+====================================================
+
+GRACE ISOLATED RUNTIME
+- Enabled and validated Grace’s official Microsoft Teams integration, corrected the Teams app package identity, and verified Teams delivery.
+- Synchronized Grace’s workspace policy with the main workspace, including concise Teams response-formatting guidance.
+
+LEGALSERVER FABRIC
+- Activated Grace’s governed read-only LegalServer Fabric connection using the shared release and Grace-owned protected runtime configuration; legacy connector references were removed from active surfaces.
+- Completed the bounded 42-tool Fabric smoke test, including the freshness check, before and after the Teams-formatting restart; both passed 42/42.
+- Documented the shared publish and Grace sync workflow, preserving rollback material and excluding secrets and client data.
+
+REPORTING
+- Answered a calendar-year 2025 aggregate outreach-events question from governed LegalServer data with the required Eastern freshness time; no client-level data was used.
+
+- No credentials, tokens, client data, or message contents were added to this README.
