@@ -4577,3 +4577,18 @@ REPORTING
 - Answered a calendar-year 2025 aggregate outreach-events question from governed LegalServer data with the required Eastern freshness time; no client-level data was used.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-12 (Session — Teams governance draft and Adrian diagnostics)
+====================================================
+
+TEAMS CLIENT-DATA GOVERNANCE
+- Reviewed the v1.24 request against the live Teams and LegalServer Fabric configuration; confirmed the current policy text was Matt-only and that no executable sender-authorization allowlist was enforcing client-data release.
+- Created and revised the separate `AGENTS.v1.24-draft.md` policy copy, including authorized-person scope and Teams-only private-channel wording; the live `AGENTS.md`, gateway, MCP, and code remained unchanged pending approval.
+- Confirmed the gateway supports peer/account bindings in principle, but the active Teams configuration still needs an explicit personal-chat and sender allowlist to enforce the requested scope.
+
+ADRIAN TEAMS DIAGNOSTICS
+- Corrected the initial shared-runtime assumption: Adrian has a separate healthy gateway and reachable tunnel, with the Teams plugin loading successfully.
+- Isolated the remaining response failure to Adrian’s unavailable OpenAI OAuth provider/plugin profile; no configuration changes were made. Discord permission warnings were unrelated.
+
+- No credentials, tokens, client data, or message contents were added to this README.
