@@ -4592,3 +4592,14 @@ ADRIAN TEAMS DIAGNOSTICS
 - Isolated the remaining response failure to Adrian’s unavailable OpenAI OAuth provider/plugin profile; no configuration changes were made. Discord permission warnings were unrelated.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-13 (Session — Teams policy draft completion)
+====================================================
+
+TEAMS CLIENT-DATA GOVERNANCE
+- Corrected the separate `AGENTS.v1.24-draft.md` copy per Matt’s requested Teams client-data scope and group/private-channel wording; generated and attached the complete unified diff.
+- Verified the live `AGENTS.md` remained unchanged and no gateway, MCP, or code configuration was modified.
+- Reported the exact Teams DM allowlist settings needed to restrict direct messages to Matt; no settings were changed.
+
+- No credentials, tokens, client data, or message contents were added to this README.
