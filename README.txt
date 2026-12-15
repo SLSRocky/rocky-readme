@@ -4603,3 +4603,24 @@ TEAMS CLIENT-DATA GOVERNANCE
 - Reported the exact Teams DM allowlist settings needed to restrict direct messages to Matt; no settings were changed.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-14 (Session — policy, reporting, hotline documentation, and runtime diagnostics)
+====================================================
+
+TEAMS CLIENT-DATA GOVERNANCE
+- Revised the separate `AGENTS.v1.24-draft.md` policy copy to define client-data scope, authorized-person access, and verified private Teams one-to-one requirements; the live policy and gateway configuration remained unchanged pending approval.
+- Reported the required Teams DM allowlist settings without exposing identifiers or changing the gateway.
+
+RTC WEEKLY REPORTS
+- Repaired and re-enabled the Monday RTC weekly-report automation after isolating stale local credential use from the refreshed protected Gateway credential path.
+- Verified the Dec 7–13 report package: seven daily windows, 35,887 Zoom records, 633 external inbound calls, 224 eligible and 63 non-eligible calls, four SharePoint PDFs, and an unsent Outlook draft; temporary cleanup completed and no email was sent.
+
+HOTLINE DOCUMENTATION
+- Generated and verified the flow-ordered SLS Main Hotline PDF, pairing audio transcripts with the language, ZIP, Main Menu, Housing, Family, and Employment prompt sections and documenting confirmed versus unverified keypad mappings.
+
+ADRIAN AND GITHUB DIAGNOSTICS
+- Confirmed Adrian’s separate gateway, Teams plugin, and public tunnel were healthy; isolated the remaining response issue to an unavailable OpenAI OAuth provider/plugin profile without changing configuration.
+- Verified protected GitHub deploy-key access for the SLS Zoom Dashboard repository and stored only non-secret environment pointers; private key material remained protected.
+
+- No credentials, tokens, client data, or message contents were added to this README.
