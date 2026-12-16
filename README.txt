@@ -4624,3 +4624,19 @@ ADRIAN AND GITHUB DIAGNOSTICS
 - Verified protected GitHub deploy-key access for the SLS Zoom Dashboard repository and stored only non-secret environment pointers; private key material remained protected.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-15 (Session — reporting, dashboard deployment, governance, and runtime operations)
+====================================================
+
+LEGALSERVER REPORTING
+- Answered Matt's read-only time-off comparison using governed LegalServer Fabric calendar data and reported the Eastern freshness time; no client-identifying data was used.
+- Completed and verified additional authorized LegalServer case-field update batches through the governed workflow, recording aggregate results only and leaving no pending batch.
+
+SLS ZOOM DASHBOARD
+- Updated EmergencyCode authorization to use the supplied organizational email allowlist with case-insensitive matching, and confirmed staging and production deployments.
+- Fixed hotline closure authorization for alternate Entra email claims; pushed the verified change and confirmed staging success. The remaining production active-engagements issue was documented as a webhook/backfill diagnostic, with no production deployment initiated.
+
+OPENCLAW OPERATIONS
+- Selectively disabled Rocky and Adrian Discord communication while preserving Grace's separate Discord service and leaving Teams enabled; verified the resulting account and service state.
+- Preserved protected credentials and excluded client data, tokens, and message contents from this README.
