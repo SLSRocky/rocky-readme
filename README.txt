@@ -4640,3 +4640,17 @@ SLS ZOOM DASHBOARD
 OPENCLAW OPERATIONS
 - Selectively disabled Rocky and Adrian Discord communication while preserving Grace's separate Discord service and leaving Teams enabled; verified the resulting account and service state.
 - Preserved protected credentials and excluded client data, tokens, and message contents from this README.
+
+====================================================
+2026-12-16 (Session — Adrian Teams troubleshooting and Lucy upgrade)
+====================================================
+
+ADRIAN TEAMS DIAGNOSTICS
+- Confirmed Adrian's separate OpenClaw instance, model path, Cloudflare webhook reachability, and Teams app package structure; the remaining personal-DM issue was isolated to the live Teams sender allowlist rather than the model or webhook.
+- Identified the required allowlist correction for Matt's Teams sender while preserving the existing entry; Matt reported the change working, with live post-change verification still pending.
+
+LUCY OPENCLAW OPERATIONS
+- Verified Lucy's sudoers protection and systemd service, then upgraded the isolated Lucy OpenClaw installation from 2026.9.8 to 2026.12.12 after the built-in updater's ownership preflight failed.
+- Documented the controlled direct npm fallback and verification steps for future Lucy upgrades; the host npm installation was left unchanged.
+
+- No credentials, tokens, client data, or message contents were added to this README.
