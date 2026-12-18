@@ -4654,3 +4654,18 @@ LUCY OPENCLAW OPERATIONS
 - Documented the controlled direct npm fallback and verification steps for future Lucy upgrades; the host npm installation was left unchanged.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-17 (Session — Lucy Teams/Microsoft 365 operations and report authentication)
+====================================================
+
+LUCY TEAMS AND MICROSOFT 365 OPERATIONS
+- Corrected Lucy's Teams webhook, app package, and default-model configuration in the service's actual state root; verified the public route rejects unsigned probes as expected.
+- Verified Lucy's scoped Microsoft 365 permissions and mailbox access policy. SharePoint app-only access to the target site remains blocked pending a site-specific `Sites.Selected` grant through an authorized administrator connection; no scope broadening was performed.
+- Documented the dedicated Lucy gateway/tunnel configuration and safe resume steps without changing unrelated tunnel routes.
+
+RTC AND YULAA REPORTING
+- Completed and verified the Nov. 30–Dec. 6 RTC report package, SharePoint uploads, and unsent Outlook draft.
+- A subsequent LegalServer Reports API authentication failure returned HTTP 401 in both the RTC and YULAA runners. No extraction, SharePoint update, email delivery, or LegalServer write was treated as completed; credentials/configuration must be verified before retrying.
+
+- No credentials, tokens, client data, or message contents were added to this README.
