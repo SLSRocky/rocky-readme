@@ -4669,3 +4669,11 @@ RTC AND YULAA REPORTING
 - A subsequent LegalServer Reports API authentication failure returned HTTP 401 in both the RTC and YULAA runners. No extraction, SharePoint update, email delivery, or LegalServer write was treated as completed; credentials/configuration must be verified before retrying.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-19 (Session — Ally provider operations)
+====================================================
+
+ALLY OPENAI PROVIDER OPERATIONS
+- The Ally runtime repeatedly reported that its configured OpenAI OAuth provider was unavailable during token refresh, so no live provider catalog was returned; re-authentication or provider/plugin diagnostics remain required before relying on that model path.
+- No credentials, tokens, client data, or message contents were added to this README.
