@@ -4677,3 +4677,11 @@ RTC AND YULAA REPORTING
 ALLY OPENAI PROVIDER OPERATIONS
 - The Ally runtime repeatedly reported that its configured OpenAI OAuth provider was unavailable during token refresh, so no live provider catalog was returned; re-authentication or provider/plugin diagnostics remain required before relying on that model path.
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-20 (Session — Ally provider operations)
+====================================================
+
+ALLY OPENAI PROVIDER OPERATIONS
+- The Ally runtime continued to report that its configured OpenAI OAuth provider was unavailable during token refresh, preventing a live provider catalog from being returned; provider/plugin diagnostics or re-authentication remain required before relying on that model path.
+- No credentials, tokens, client data, or message contents were added to this README.
