@@ -4685,3 +4685,16 @@ ALLY OPENAI PROVIDER OPERATIONS
 ALLY OPENAI PROVIDER OPERATIONS
 - The Ally runtime continued to report that its configured OpenAI OAuth provider was unavailable during token refresh, preventing a live provider catalog from being returned; provider/plugin diagnostics or re-authentication remain required before relying on that model path.
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-21 (Session — Teams authentication and Lucy memory operations)
+====================================================
+
+ROCKY TEAMS AUTHENTICATION
+- Repaired Rocky's Microsoft Teams Azure authentication using the corrected app configuration and replacement secret-store value; `channels status --probe` verified the default Teams channel enabled, configured, running, and connected.
+
+LUCY MEMORY AND ISOLATION
+- Set up Lucy's isolated memory workspace with Lossless Claw and QMD keyword collections, while preserving separate runtime, credentials, and Microsoft 365/Zoom/LegalServer configuration.
+- Documented that QMD vector support remains unverified because native install scripts were restricted, and that retention/deletion policy remains a separate pending decision.
+
+- No credentials, tokens, client data, or message contents were added to this README.
