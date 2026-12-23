@@ -4698,3 +4698,24 @@ LUCY MEMORY AND ISOLATION
 - Documented that QMD vector support remains unverified because native install scripts were restricted, and that retention/deletion policy remains a separate pending decision.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-22 (Session — Monday alerts, LegalServer Fabric, and operational verification)
+====================================================
+
+MONDAY ALERTS
+- Deployed and verified the dexter-monday-alerts production app and Zoom chatbot installation webhook.
+- Fixed Upstash Redis compatibility in the webhook and checker, including correct handling of the Upstash result field; installation storage was confirmed.
+- Configured the weekday 2:00 PM Eastern checker against the Monday board and Done status. A manual production check remains blocked by protected cron-secret access; no live alert was sent during the attempted check.
+
+LEGALSERVER FABRIC
+- Published and verified Fabric v0.18.0 across Rocky, Adrian, Dexter, Grace, and Lucy: 43 governed tools, including list_case_numbers, from the shared release.
+- Corrected Adrian wrapper ownership and connected Lucy to the shared release while preserving Lucy-owned credentials and rollback material.
+- Added fixed runtime-path documentation and repaired the AGENTS verifier; synchronized the approved policy file across all five runtimes with preserved ownership/modes and verified sudoers checks.
+
+DOCUMENTS AND REPORTING
+- Created and verified an editable Word reconstruction of the supplied evaluation PDF and updated only Lucy Teams app icon assets in a separate package.
+- Corrected the YULAA review URL's blank filter and verified its sanitization, but subsequent authenticated and unauthenticated requests remained HTTP 401; no extraction or downstream update occurred.
+- Completed read-only Good Story reporting with category/date semantics and freshness guidance. A public CT Judicial lookup remained unavailable due to HTTP 504 and a local browser dependency issue.
+
+- No credentials, tokens, client data, or message contents were added to this README.
