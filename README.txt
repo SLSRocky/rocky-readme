@@ -4719,3 +4719,23 @@ DOCUMENTS AND REPORTING
 - Completed read-only Good Story reporting with category/date semantics and freshness guidance. A public CT Judicial lookup remained unavailable due to HTTP 504 and a local browser dependency issue.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-23 (Session — Discord shutdown, Monday alerts, and LegalServer guide)
+====================================================
+
+OPENCLAW OPERATIONS
+- Disabled Discord across the Rocky, Adrian, Lucy, Dexter, and Grace profiles; validated the configurations and confirmed Teams remained enabled and connected.
+
+MONDAY ALERTS
+- Completed and verified the Dexter Monday.com alerts integration: webhook subscriptions, challenge verification, QStash scheduling, item revalidation, and safe completion/reschedule skips.
+- A controlled production test produced both the 24-hour and due-date Zoom Team Chat alerts; local tests passed 3/3, production health returned HTTP 200, and unauthorized webhook requests returned HTTP 401.
+
+LEGALSERVER QUESTION GUIDE
+- Updated and verified the permanent `slsdataquestions` Vercel site with the Good Stories documentation panel; the site remained READY and served HTTP 200.
+- Deleted the unused `legalserver-question-guide` Vercel project at Matt's request; the permanent project was preserved.
+
+REPORTING AND AUTOMATION
+- The Monday-alert live manual path and the maintained YULAA runner still require protected authentication; no unauthorized bypass, LegalServer extraction, downstream delivery, or live alert was treated as completed.
+
+- No credentials, tokens, client data, or message contents were added to this README.
