@@ -4739,3 +4739,16 @@ REPORTING AND AUTOMATION
 - The Monday-alert live manual path and the maintained YULAA runner still require protected authentication; no unauthorized bypass, LegalServer extraction, downstream delivery, or live alert was treated as completed.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-24 (Session — CT Judicial OCR verification and filing/calendar reporting)
+====================================================
+
+CT JUDICIAL / AMIR REPORTING
+- Completed local PaddleOCR verification for the remaining review PDFs in the combined 320-case filing project, adding 173 OCR-confirmed matching documents across 128 dockets and producing a revised workbook with 1,066 total matched filings.
+- Documented 11 large scans requiring lower-confidence fallback review; no additional matches were added from that fallback pass.
+- Cross-referenced all 244 distinct filing dates against the governed LegalServer calendar using exact-date lookups, then created and verified separate broad and staff-filtered Excel workbooks. The broad workbook contains 10,001 filing/calendar rows; the staff-filtered workbook contains 525 filing/calendar matches.
+- Began a separate summons/defendant extraction workbook for the combined case set, expanding the document-type scope to include Connecticut small-claims writs and adding review handling for missing or unreadable source documents.
+- Uploaded the verified workbooks to the approved SharePoint CT Judicial/Amir folder; no email or public posting was made.
+
+- No credentials, tokens, client data, or message contents were added to this README.
