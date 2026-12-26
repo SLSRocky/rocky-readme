@@ -4752,3 +4752,13 @@ CT JUDICIAL / AMIR REPORTING
 - Uploaded the verified workbooks to the approved SharePoint CT Judicial/Amir folder; no email or public posting was made.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-25 (Session — CT Judicial summons and LegalServer cross-reference work)
+====================================================
+
+CT JUDICIAL / SHAREPOINT WORKBOOKS
+- Rechecked the summons/defendant address workbook against source documents, corrected only document-supported discrepancies, and verified the updated original workbook in the approved SharePoint folder.
+- Created and uploaded a separate LegalServer name-match cross-reference workbook for review. The results are potential name matches only because the governed connector does not expose client addresses or support address filtering; no address-confirmed matches were claimed.
+
+- No credentials, tokens, client data, or message contents were added to this README.
