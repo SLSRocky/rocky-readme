@@ -4762,3 +4762,15 @@ CT JUDICIAL / SHAREPOINT WORKBOOKS
 - Created and uploaded a separate LegalServer name-match cross-reference workbook for review. The results are potential name matches only because the governed connector does not expose client addresses or support address filtering; no address-confirmed matches were claimed.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-28 (Session — transcript delivery and reporting blockers)
+====================================================
+
+DOCUMENT DELIVERY
+- Created and verified a searchable five-page PDF transcript of a public-record research project, then uploaded it to the approved SharePoint project folder and verified the resulting item. No email was sent and no source workbook or remote existing file was modified.
+
+REPORTING AND AUTOMATION
+- The read-only YULAA Judicial workflow was blocked by HTTP 401 from the scoped LegalServer report; no extraction or downstream update occurred.
+- The weekly RTC pipeline completed its daily collection and PDF generation but stopped at SharePoint upload on an existing-file conflict; the email draft was not created.
+- Nightly README automation had repeated failures before this successful run; no credentials, tokens, client data, or message contents were added to this README.
