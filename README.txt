@@ -4774,3 +4774,12 @@ REPORTING AND AUTOMATION
 - The read-only YULAA Judicial workflow was blocked by HTTP 401 from the scoped LegalServer report; no extraction or downstream update occurred.
 - The weekly RTC pipeline completed its daily collection and PDF generation but stopped at SharePoint upload on an existing-file conflict; the email draft was not created.
 - Nightly README automation had repeated failures before this successful run; no credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-29 (Session — automation recovery and blocker follow-up)
+====================================================
+
+REPORTING AND AUTOMATION
+- Recovered the prior Nightly README Update and confirmed its December 28 README commit was pushed successfully.
+- RTC weekly reporting remained blocked at SharePoint by an existing-file conflict, and the read-only YULAA Judicial workflow remained blocked by LegalServer authorization; no retries or external writes were performed.
+- No credentials, tokens, client data, or message contents were added to this README.
