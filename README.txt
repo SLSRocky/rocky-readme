@@ -4792,3 +4792,13 @@ REPORTING AND AUTOMATION
 - Confirmed the prior Nightly README Update recovery and push, while the RTC SharePoint existing-file conflict and read-only YULAA LegalServer authorization blocker remained outstanding; no retries or external writes were performed.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2026-12-31 (Session — operational monitoring blockers)
+====================================================
+
+REPORTING AND ALERTING
+- The GHLA rejected-transfer monitoring runner executed its scheduled checks but the upstream request repeatedly returned HTTP 401; no alert was treated as sent or completed.
+- The Monday daily call-summary sync also remained blocked when its dashboard endpoint returned HTTP 404; no summary update was treated as completed.
+
+- No credentials, tokens, client data, or message contents were added to this README.
