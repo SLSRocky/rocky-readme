@@ -4802,3 +4802,13 @@ REPORTING AND ALERTING
 - The Monday daily call-summary sync also remained blocked when its dashboard endpoint returned HTTP 404; no summary update was treated as completed.
 
 - No credentials, tokens, client data, or message contents were added to this README.
+
+====================================================
+2027-01-01 (Session — reporting completion and authentication blocker)
+====================================================
+
+REPORTING AND OPERATIONS
+- Completed and uploaded the December 2026 Staff ISP report to the approved SharePoint folder; the verified output contained 1,835 rows and 192 unique IPs.
+- The December 2026 RTC monthly data pull completed with no cap-splitting days observed, but report generation was blocked by an HTTP 401 from the LegalServer demographics helper; no draft email or report attachments were created.
+
+- No credentials, tokens, client data, or message contents were added to this README.
